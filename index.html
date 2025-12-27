@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demon Slayer Fan Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Demon Slayer Hub</div>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#characters">Characters</a>
+      <a href="#arcs">Story Arcs</a>
+      <a href="#join">Join</a>
+    </nav>
+    <button id="theme-toggle" class="btn-outline">Dark Mode</button>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h1>Step Into the Demon Slayer Corps</h1>
+        <p>
+          Celebrate the world of Tanjiro, Nezuko, and the Hashira with this fan‑made showcase built for WebWiz induction tasks.
+        </p>
+        <div class="hero-actions">
+          <a href="#characters" class="btn-primary">Explore Characters</a>
+          <a href="#join" class="btn-secondary">Join the Fan Corps</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/tanjiro-nezuko-hero.png" alt="Tanjiro and Nezuko" />
+      </div>
+    </section>
+
+    <!-- Showcase Grid: Characters -->
+    <section id="characters" class="section">
+      <h2>Main Characters</h2>
+      <p class="section-subtitle">
+        Meet the core members of the Demon Slayer story.
+      </p>
+      <div class="grid">
+        <article class="card">
+          <img src="images/tanjiro.png" alt="Tanjiro Kamado" />
+          <h3>Tanjiro Kamado</h3>
+          <p>
+            A kind‑hearted boy who joins the Demon Slayer Corps after his family is slaughtered and his sister is turned into a demon.
+          </p>
+          <span class="tag">Water & Sun Breathing</span>
+        </article>
+
+        <article class="card">
+          <img src="images/nezuko.png" alt="Nezuko Kamado" />
+          <h3>Nezuko Kamado</h3>
+          <p>
+            Tanjiro’s younger sister who becomes a demon yet retains her human emotions and fights alongside him.
+          </p>
+          <span class="tag">Demon • Bamboo Muzzle</span>
+        </article>
+
+        <article class="card">
+          <img src="images/zenitsu.png" alt="Zenitsu Agatsuma" />
+          <h3>Zenitsu Agatsuma</h3>
+          <p>
+            A cowardly Demon Slayer who unleashes incredible power when unconscious, specializing in Thunder Breathing.
+          </p>
+          <span class="tag">Thunder Breathing</span>
+        </article>
+
+        <article class="card">
+          <img src="images/inosuke.png" alt="Inosuke Hashibira" />
+          <h3>Inosuke Hashibira</h3>
+          <p>
+            A hot‑headed fighter wearing a boar mask, known for his self‑taught Beast Breathing style.
+          </p>
+          <span class="tag">Beast Breathing</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Story Arcs -->
+    <section id="arcs" class="section section-alt">
+      <h2>Iconic Story Arcs</h2>
+      <p class="section-subtitle">
+        A quick look at some of the most loved arcs from the anime.
+      </p>
+      <div class="grid">
+        <article class="card">
+          <h3>Final Selection</h3>
+          <p>
+            Tanjiro’s first trial as an aspiring Demon Slayer on Mount Fujikasane, facing deadly demons in a week‑long survival exam.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Mugen Train</h3>
+          <p>
+            Tanjiro and his friends team up with Flame Hashira Rengoku to battle Enmu aboard a mysterious train.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Entertainment District</h3>
+          <p>
+            The group joins Sound Hashira Tengen Uzui to uncover demon activity in a glamorous yet dangerous district.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Join / Subscribe (JS interactivity target) -->
+    <section id="join" class="section">
+      <h2>Join the Fan Corps</h2>
+      <p class="section-subtitle">
+        Subscribe to get updates about new episodes, wallpapers, and fan events.
+      </p>
+
+      <form id="subscribe-form" class="subscribe-form">
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+          required
+        />
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </form>
+
+      <p id="subscribe-message" class="subscribe-message hidden">
+        Thanks for joining the Demon Slayer Fan Corps! Check your inbox for a crow message.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Demon Slayer Fan Hub. Built for WebWiz Induction Tasks.</p>
+    <div class="socials">
+      <a href="#">Instagram</a>
+      <a href="#">GitHub</a>
+      <a href="#">Discord</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
